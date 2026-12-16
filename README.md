@@ -9,7 +9,7 @@ Busco me tornar um desenvolvedor backend ou atuar como analista de Cybersecurity
 
 ## 🛠️ Stacks
 
-[![Skills](https://skillicons.dev/icons?i=ts,nodejs,express,git,github,mongodb,postgres,prisma,docker&theme=dark)](https://skillicons.dev)
+[![Skills](https://skillicons.dev/icons?i=ts,nodejs,express,git,github,mongodb,postgres,prisma,docker,postman&theme=dark)](https://skillicons.dev)
 
 ## 🏗️ Arquitetura
 
